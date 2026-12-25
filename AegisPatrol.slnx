@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AegisPatrol.AppHost/AegisPatrol.AppHost.csproj" />
+    <Project Path="src/AegisPatrol.Contracts/AegisPatrol.Contracts.csproj" />
+    <Project Path="src/AegisPatrol.ServiceDefaults/AegisPatrol.ServiceDefaults.csproj" />
+    <Project Path="src/Patrol.Api/Patrol.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Patrol.UnitTests/Patrol.UnitTests.csproj" />
+  </Folder>
+</Solution>
