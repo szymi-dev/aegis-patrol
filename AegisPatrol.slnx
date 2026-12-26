@@ -1,21 +1,15 @@
 <Solution>
-  <Folder Name="/.github/">
-    <File Path="dependabot.yml" />
-  </Folder>
-  <Folder Name="/.github/Workflows/">
-    <File Path="ci.yml" />
-  </Folder>
   <Folder Name="/Elementy rozwiązania/">
     <File Path="Directory.Build.props" />
     <File Path="Directory.Packages.props" />
   </Folder>
   <Folder Name="/src/">
-    <Project Path="../../../../../../../../AeroApp/aegis-patrol/src/AegisPatrol.AppHost/AegisPatrol.AppHost.csproj" />
-    <Project Path="../../../../../../../../AeroApp/aegis-patrol/src/AegisPatrol.Contracts/AegisPatrol.Contracts.csproj" />
-    <Project Path="../../../../../../../../AeroApp/aegis-patrol/src/AegisPatrol.ServiceDefaults/AegisPatrol.ServiceDefaults.csproj" />
-    <Project Path="../../../../../../../../AeroApp/aegis-patrol/src/Patrol.Api/Patrol.Api.csproj" />
+    <Project Path="src/AegisPatrol.AppHost/AegisPatrol.AppHost.csproj" />
+    <Project Path="src/AegisPatrol.Contracts/AegisPatrol.Contracts.csproj" />
+    <Project Path="src/AegisPatrol.ServiceDefaults/AegisPatrol.ServiceDefaults.csproj" />
+    <Project Path="src/Patrol.Api/Patrol.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="../../../../../../../../AeroApp/aegis-patrol/tests/Patrol.UnitTests/Patrol.UnitTests.csproj" />
+    <Project Path="tests/Patrol.UnitTests/Patrol.UnitTests.csproj" />
   </Folder>
 </Solution>
